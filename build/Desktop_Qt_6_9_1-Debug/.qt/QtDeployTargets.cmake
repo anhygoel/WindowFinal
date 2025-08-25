@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appWindowFinal_FILE /home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/appWindowFinal)
+set(__QT_DEPLOY_TARGET_appWindowFinal_TYPE EXECUTABLE)

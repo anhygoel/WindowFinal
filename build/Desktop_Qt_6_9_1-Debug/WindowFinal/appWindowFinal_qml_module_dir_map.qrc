@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/WindowFinal">/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/WindowFinal</file>
+
+  </qresource>
+</RCC>

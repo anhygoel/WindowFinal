@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 31,
+                        "durationMicroseconds": 89,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 21
+                    }
+                ],
+                "filePath": "/home/anhygoel/WindowFinal/Main.qml"
+            }
+        ],
+        "moduleId": "WindowFinal(appWindowFinal)"
+    }
+]

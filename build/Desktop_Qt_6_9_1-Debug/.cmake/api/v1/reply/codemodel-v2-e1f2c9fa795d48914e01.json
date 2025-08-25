@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-92415b76f044c15be8f7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "WindowFinal",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-d077d7bf9745dec051d8.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-c46624abb54ab95fbed8.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-c3d7f59ee0f83b90ebe1.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-a5b8889cb33e7be29bdf.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-3dea929d8615048a1b4d.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal-Debug-47c8eea56d8e67d10d16.json",
+					"name" : "appWindowFinal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_autogen-Debug-ed8c83cba35cf93ff7ed.json",
+					"name" : "appWindowFinal_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_autogen_timestamp_deps-Debug-064bf9c9f6adb41aae64.json",
+					"name" : "appWindowFinal_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_copy_qml-Debug-012af9fb051725cacc47.json",
+					"name" : "appWindowFinal_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_copy_res-Debug-c871b458e595330176fc.json",
+					"name" : "appWindowFinal_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_qmlimportscan-Debug-3ef1d93465f2c9643d08.json",
+					"name" : "appWindowFinal_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_qmllint-Debug-eb216d14f596a4699a77.json",
+					"name" : "appWindowFinal_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_qmllint_json-Debug-4013935a9521acb7c516.json",
+					"name" : "appWindowFinal_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_qmllint_module-Debug-028efd0b20718f106c8f.json",
+					"name" : "appWindowFinal_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWindowFinal_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWindowFinal_qmltyperegistration-Debug-2367ba5d73a1ee856903.json",
+					"name" : "appWindowFinal_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appWindowFinal_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appWindowFinal_aotstats_target-Debug-d108b46373cfc18ef96b.json",
+					"name" : "module_appWindowFinal_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug",
+		"source" : "/home/anhygoel/WindowFinal"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,14 @@
+-rootPath
+/home/anhygoel/WindowFinal
+-cmake-output
+-output-file
+/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/.qt/qml_imports/appWindowFinal_conf.cmake
+-importPath
+/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/WindowFinal
+-importPath
+/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug
+-importPath
+/run/media/anhygoel/SSD/apps/6.9.1/gcc_64/qml
+-qrcFiles
+/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/.qt/rcc/qmake_WindowFinal.qrc
+/home/anhygoel/WindowFinal/build/Desktop_Qt_6_9_1-Debug/.qt/rcc/appWindowFinal_raw_qml_0.qrc
